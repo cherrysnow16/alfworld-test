@@ -140,7 +140,8 @@ class SearchEnvironmentManager(EnvironmentManagerBase):
             state_seq = [{
                 "state": traj[0]['anchor_obs'],
                 "reward": 0,
-                "active_masks": traj[0]['active_masks']
+                "active_masks": traj[0]['active_masks'],
+                "subgoal": traj[0].get('subgoal'),
             }]
             action_seq = []
 
@@ -151,7 +152,8 @@ class SearchEnvironmentManager(EnvironmentManagerBase):
                     state_seq.append({
                         "state": traj[j]['anchor_obs'],
                         "reward": traj[j-1]['rewards'],
-                        "active_masks": traj[j-1]['active_masks']
+                        "active_masks": traj[j-1]['active_masks'],
+                        "subgoal": traj[j].get('subgoal'),
                     })
                     raw_response = tokenizer.decode(traj[j-1]['responses'])
                     action, valid = self.projection_f([raw_response])
@@ -162,7 +164,8 @@ class SearchEnvironmentManager(EnvironmentManagerBase):
                 state_seq.append({
                     "state": traj[j]['anchor_obs'],
                     "reward": traj[j-1]['rewards'],
-                    "active_masks": traj[j-1]['active_masks']
+                    "active_masks": traj[j-1]['active_masks'],
+                    "subgoal": traj[j].get('subgoal'),
                 })
                 raw_response = tokenizer.decode(traj[j-1]['responses'])
                 action, valid = self.projection_f([raw_response])
@@ -360,7 +363,8 @@ class AlfWorldEnvironmentManager(EnvironmentManagerBase):
             state_seq = [{
                 "state": initial_state,
                 "reward": 0,
-                "active_masks": traj[0]['active_masks']
+                "active_masks": traj[0]['active_masks'],
+                "subgoal": traj[0].get('subgoal'),
             }]
             
             total_batch_list[i][0]['anchor_obs'] = initial_state
@@ -371,7 +375,8 @@ class AlfWorldEnvironmentManager(EnvironmentManagerBase):
                     state_seq.append({
                         "state": success_state,
                         "reward": traj[j-1]['rewards'],
-                        "active_masks": traj[j-1]['active_masks']
+                        "active_masks": traj[j-1]['active_masks'],
+                        "subgoal": traj[j].get('subgoal'),
                     })
                     
                     total_batch_list[i][j]['anchor_obs'] = success_state
@@ -430,7 +435,8 @@ class AlfWorldEnvironmentManager(EnvironmentManagerBase):
                 state_seq.append({
                     "state": current_state,
                     "reward": traj[j-1]['rewards'],
-                    "active_masks": traj[j-1]['active_masks']
+                    "active_masks": traj[j-1]['active_masks'],
+                    "subgoal": traj[j].get('subgoal'),
                 })
                 total_batch_list[i][j]['anchor_obs'] = current_state
                 action_seq.append(response_map.get((i, j-1, False), ""))
@@ -581,7 +587,8 @@ class SokobanEnvironmentManager(EnvironmentManagerBase):
             state_seq = [{
                 "state": traj[0]['anchor_obs'],
                 "reward": 0,
-                "active_masks": traj[0]['active_masks']
+                "active_masks": traj[0]['active_masks'],
+                "subgoal": traj[0].get('subgoal'),
             }]
             action_seq = []
 
@@ -592,7 +599,8 @@ class SokobanEnvironmentManager(EnvironmentManagerBase):
                     state_seq.append({
                         "state": traj[j]['anchor_obs'],
                         "reward": traj[j-1]['rewards'],
-                        "active_masks": traj[j-1]['active_masks']
+                        "active_masks": traj[j-1]['active_masks'],
+                        "subgoal": traj[j].get('subgoal'),
                     })
                     raw_response = tokenizer.decode(traj[j-1]['responses'])
                     action, valid = self.projection_f([raw_response])
@@ -603,7 +611,8 @@ class SokobanEnvironmentManager(EnvironmentManagerBase):
                 state_seq.append({
                     "state": traj[j]['anchor_obs'],
                     "reward": traj[j-1]['rewards'],
-                    "active_masks": traj[j-1]['active_masks']
+                    "active_masks": traj[j-1]['active_masks'],
+                    "subgoal": traj[j].get('subgoal'),
                 })
                 raw_response = tokenizer.decode(traj[j-1]['responses'])
                 action, valid = self.projection_f([raw_response])

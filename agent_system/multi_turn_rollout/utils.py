@@ -215,19 +215,23 @@ def extract_unique_states(state_list, use_similarity=False, similarity_threshold
 
     if not use_similarity:
         unique_state_list = []
-        # Use a set for efficient checking of unique states
         unique_state_hashes = set()
+        hash_to_idx = {}
 
         for traj in state_list:
             for step in traj:
                 state_arr = step['state']
-                state_hash = to_hashable(state_arr)
+                subgoal = step.get('subgoal')
+                if subgoal is not None:
+                    state_hash = (to_hashable(state_arr), int(subgoal))
+                else:
+                    state_hash = to_hashable(state_arr)
                 if state_hash not in unique_state_hashes:
+                    hash_to_idx[state_hash] = len(unique_state_list)
                     unique_state_list.append(state_arr)
                     unique_state_hashes.add(state_hash)
-        
-        # Map unique states to indices
-        state_to_idx = {to_hashable(state): i for i, state in enumerate(unique_state_list)}
+
+        state_to_idx = hash_to_idx
         idx_to_state = {i: state for i, state in enumerate(unique_state_list)}
         return unique_state_list, state_to_idx, idx_to_state
 
@@ -280,13 +284,23 @@ def build_trajectory(state_list, action_list, state_to_idx):
     for i in range(len(state_list)):
         trajectory.append([])
         for j in range(len(state_list[i]) - 1):
-            src_state = state_list[i][j]['state']
-            dst_state = state_list[i][j + 1]['state']
-            src_idx = state_to_idx[to_hashable(src_state)]
-            dst_idx = state_to_idx[to_hashable(dst_state)]
+            src_step = state_list[i][j]
+            dst_step = state_list[i][j + 1]
+            src_state = src_step['state']
+            dst_state = dst_step['state']
+            src_subgoal = src_step.get('subgoal')
+            dst_subgoal = dst_step.get('subgoal')
+            if src_subgoal is not None:
+                src_hash = (to_hashable(src_state), int(src_subgoal))
+                dst_hash = (to_hashable(dst_state), int(dst_subgoal) if dst_subgoal is not None else None)
+            else:
+                src_hash = to_hashable(src_state)
+                dst_hash = to_hashable(dst_state)
+            src_idx = state_to_idx[src_hash]
+            dst_idx = state_to_idx[dst_hash]
             action_label = action_list[i][j]
-            src_reward = state_list[i][j]['reward']
-            dst_reward = state_list[i][j + 1]['reward']
+            src_reward = src_step['reward']
+            dst_reward = dst_step['reward']
             trajectory[i].append((src_idx, action_label, dst_idx, src_reward, dst_reward))
     return trajectory
 

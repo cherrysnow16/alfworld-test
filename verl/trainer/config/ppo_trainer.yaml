@@ -251,6 +251,7 @@ algorithm:
     mode: "mean_norm" # "mean_norm" or "mean_std_norm"
     enable_similarity: False # whether to use similarity-based anchor state grouping in GiGPO (supported for text-only tasks)
     similarity_thresh: 0.95 # similarity threshold for GiGPO (0.0, 1.0)
+  use_subgoal_graph: False  # augment RewardFlow graph nodes with heuristic subgoal labels
   # rewardflow:
   #   difference: True # True for rewardflow with difference reward
   #   propagate: decay # decay or pr

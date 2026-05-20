@@ -1,0 +1,1687 @@
+[
+  {
+    "traj_idx": 0,
+    "task": "put a clean fork in countertop.",
+    "success": false,
+    "steps": [
+      {
+        "step": 0,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 1,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 2,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 3,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 4,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 5,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 6,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 7,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 8,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 9,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 10,
+        "action": "take fork 1 from diningtable 1",
+        "response": "take fork 1 from diningtable 1",
+        "next_obs": "You pick up the fork 1 from the diningtable 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 11,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 12,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 13,
+        "action": "go to dishwasher 1",
+        "response": "go to dishwasher 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 14,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 15,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 16,
+        "action": "take fork 3 from diningtable 1",
+        "response": "take fork 3 from diningtable 1",
+        "next_obs": "You pick up the fork 3 from the diningtable 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 17,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a fork 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 18,
+        "action": "move fork 3 to countertop 1",
+        "response": "move fork 3 to countertop 1",
+        "next_obs": "You move the fork 3 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 19,
+        "action": "take fork 3 from diningtable 1",
+        "response": "take fork 3 from diningtable 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 20,
+        "action": "take fork 3 from countertop 1",
+        "response": "take fork 3 from countertop 1",
+        "next_obs": "You pick up the fork 3 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 21,
+        "action": "move fork 3 to countertop 1",
+        "response": "move fork 3 to countertop 1",
+        "next_obs": "You move the fork 3 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 22,
+        "action": "take fork 4 from diningtable 1",
+        "response": "take fork 4 from diningtable 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 23,
+        "action": "take fork 4 from diningtable 1",
+        "response": "take fork 4 from diningtable 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 24,
+        "action": "take fork 4 from diningtable 1",
+        "response": "take fork 4 from diningtable 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      }
+    ]
+  },
+  {
+    "traj_idx": 1,
+    "task": "put a clean fork in countertop.",
+    "success": true,
+    "steps": [
+      {
+        "step": 0,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 1,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 2,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 3,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 4,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 5,
+        "action": "take fork 4 from diningtable 1",
+        "response": "take fork 4 from diningtable 1",
+        "next_obs": "You pick up the fork 4 from the diningtable 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 6,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 7,
+        "action": "move fork 4 to countertop 1",
+        "response": "move fork 4 to countertop 1",
+        "next_obs": "You move the fork 4 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 8,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 9,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "You arrive at fridge 1. The fridge 1 is closed.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 10,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a fork 4, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 11,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "You arrive at fridge 1. The fridge 1 is closed.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 12,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 13,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "You arrive at fridge 1. The fridge 1 is closed.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 14,
+        "action": "open fridge 1",
+        "response": "open fridge 1",
+        "next_obs": "You open the fridge 1. The fridge 1 is open. In it, you see a apple 3, a bread 2, a egg 1, a lettuce 2, a potato 3, a potato 2, a tomato 3, and a tomato 2.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 15,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a fork 4, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 16,
+        "action": "take fork 4 from countertop 1",
+        "response": "take fork 4 from countertop 1",
+        "next_obs": "You pick up the fork 4 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 17,
+        "action": "move fork 4 to countertop 1",
+        "response": "move fork 4 to countertop 1",
+        "next_obs": "You move the fork 4 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 18,
+        "action": "take fork 4 from countertop 1",
+        "response": "take fork 4 from countertop 1",
+        "next_obs": "You pick up the fork 4 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 19,
+        "action": "move fork 4 to countertop 1",
+        "response": "move fork 4 to countertop 1",
+        "next_obs": "You move the fork 4 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 20,
+        "action": "take fork 4 from countertop 1",
+        "response": "take fork 4 from countertop 1",
+        "next_obs": "You pick up the fork 4 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 21,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 22,
+        "action": "clean fork 4 with sinkbasin 1",
+        "response": "clean fork 4 with sinkbasin 1",
+        "next_obs": "You clean the fork 4 using the sinkbasin 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 23,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 24,
+        "action": "move fork 4 to countertop 1",
+        "response": "move fork 4 to countertop 1",
+        "next_obs": "You move the fork 4 to the countertop 1.",
+        "reward": 10.0,
+        "done": true,
+        "filtered": false
+      }
+    ]
+  },
+  {
+    "traj_idx": 2,
+    "task": "put a clean fork in countertop.",
+    "success": true,
+    "steps": [
+      {
+        "step": 0,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "You arrive at fridge 1. The fridge 1 is closed.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 1,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 2,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 3,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 4,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 5,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 6,
+        "action": "inventory",
+        "response": "inventory",
+        "next_obs": "You are not carrying anything.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 7,
+        "action": "go to drawer 1",
+        "response": "go to drawer 1",
+        "next_obs": "You arrive at drawer 1. On the drawer 1, you see a peppershaker 2.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 8,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 9,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 10,
+        "action": "take fork 4 from diningtable 1",
+        "response": "take fork 4 from diningtable 1",
+        "next_obs": "You pick up the fork 4 from the diningtable 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 11,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 12,
+        "action": "move fork 4 to countertop 1",
+        "response": "move fork 4 to countertop 1",
+        "next_obs": "You move the fork 4 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 13,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 14,
+        "action": "go to dishwasher 1",
+        "response": "go to dishwasher 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 15,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a fork 4, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 16,
+        "action": "go to dishwasher 1",
+        "response": "go to dishwasher 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 17,
+        "action": "take fork 4 from countertop 1",
+        "response": "take fork 4 from countertop 1",
+        "next_obs": "You pick up the fork 4 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 18,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 19,
+        "action": "clean fork 4 with sinkbasin 1",
+        "response": "clean fork 4 with sinkbasin 1",
+        "next_obs": "You clean the fork 4 using the sinkbasin 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 20,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 21,
+        "action": "move fork 4 to countertop 1",
+        "response": "move fork 4 to countertop 1",
+        "next_obs": "You move the fork 4 to the countertop 1.",
+        "reward": 10.0,
+        "done": true,
+        "filtered": false
+      }
+    ]
+  },
+  {
+    "traj_idx": 3,
+    "task": "put a clean fork in countertop.",
+    "success": true,
+    "steps": [
+      {
+        "step": 0,
+        "action": "washfork 1",
+        "response": "washfork 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 1,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 2,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 3,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 4,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 5,
+        "action": "take fork 1 from diningtable 1",
+        "response": "take fork 1 from diningtable 1",
+        "next_obs": "You pick up the fork 1 from the diningtable 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 6,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 7,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 8,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 9,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 10,
+        "action": "clean fork 1 with sinkbasin 1",
+        "response": "clean fork 1 with sinkbasin 1",
+        "next_obs": "You clean the fork 1 using the sinkbasin 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 11,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 12,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 10.0,
+        "done": true,
+        "filtered": false
+      }
+    ]
+  },
+  {
+    "traj_idx": 4,
+    "task": "put a clean fork in countertop.",
+    "success": false,
+    "steps": [
+      {
+        "step": 0,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 1,
+        "action": "take fork 4 from diningtable 1",
+        "response": "take fork 4 from diningtable 1",
+        "next_obs": "You pick up the fork 4 from the diningtable 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 2,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 3,
+        "action": "move fork 4 to countertop 1",
+        "response": "move fork 4 to countertop 1",
+        "next_obs": "You move the fork 4 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 4,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 5,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "You arrive at fridge 1. The fridge 1 is closed.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 6,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 7,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a fork 4, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 8,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "You arrive at fridge 1. The fridge 1 is closed.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 9,
+        "action": "open fridge 1",
+        "response": "open fridge 1",
+        "next_obs": "You open the fridge 1. The fridge 1 is open. In it, you see a apple 3, a bread 2, a egg 1, a lettuce 2, a potato 3, a potato 2, a tomato 3, and a tomato 2.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 10,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 11,
+        "action": "take fork 1 from diningtable 1",
+        "response": "take fork 1 from diningtable 1",
+        "next_obs": "You pick up the fork 1 from the diningtable 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 12,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a fork 4, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 13,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 14,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 15,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 16,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 17,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 18,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 19,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 20,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 21,
+        "action": "go to dishwasher 1",
+        "response": "go to dishwasher 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 22,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 23,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 24,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      }
+    ]
+  },
+  {
+    "traj_idx": 5,
+    "task": "put a clean fork in countertop.",
+    "success": true,
+    "steps": [
+      {
+        "step": 0,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 1,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 2,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 3,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 4,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 5,
+        "action": "take fork 4 from diningtable 1",
+        "response": "take fork 4 from diningtable 1",
+        "next_obs": "You pick up the fork 4 from the diningtable 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 6,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 7,
+        "action": "move fork 4 to countertop 1",
+        "response": "move fork 4 to countertop 1",
+        "next_obs": "You move the fork 4 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 8,
+        "action": "go to fridge 1",
+        "response": "go to fridge 1",
+        "next_obs": "You arrive at fridge 1. The fridge 1 is closed.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 9,
+        "action": "open fridge 1",
+        "response": "open fridge 1",
+        "next_obs": "You open the fridge 1. The fridge 1 is open. In it, you see a apple 3, a bread 2, a egg 1, a lettuce 2, a potato 3, a potato 2, a tomato 3, and a tomato 2.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 10,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 11,
+        "action": "go to drawer 1",
+        "response": "go to drawer 1",
+        "next_obs": "You arrive at drawer 1. On the drawer 1, you see a peppershaker 2.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 12,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a fork 4, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 13,
+        "action": "take fork 4 from countertop 1",
+        "response": "take fork 4 from countertop 1",
+        "next_obs": "You pick up the fork 4 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 14,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 15,
+        "action": "clean fork 4 with sinkbasin 1",
+        "response": "clean fork 4 with sinkbasin 1",
+        "next_obs": "You clean the fork 4 using the sinkbasin 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 16,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 17,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 18,
+        "action": "clean fork 4 with sinkbasin 1",
+        "response": "clean fork 4 with sinkbasin 1",
+        "next_obs": "You clean the fork 4 using the sinkbasin 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 19,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 20,
+        "action": "move fork 4 to countertop 1",
+        "response": "move fork 4 to countertop 1",
+        "next_obs": "You move the fork 4 to the countertop 1.",
+        "reward": 10.0,
+        "done": true,
+        "filtered": false
+      }
+    ]
+  },
+  {
+    "traj_idx": 6,
+    "task": "put a clean fork in countertop.",
+    "success": false,
+    "steps": [
+      {
+        "step": 0,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 1,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 2,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 3,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 4,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 5,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 6,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 7,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 8,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 9,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 10,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 11,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 12,
+        "action": "take fork 1 from sinkbasin 1",
+        "response": "take fork 1 from sinkbasin 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 13,
+        "action": "take fork 1 from sinkbasin 1",
+        "response": "take fork 1 from sinkbasin 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 14,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 15,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 16,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 17,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 18,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 19,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 20,
+        "action": "take fork 4 from diningtable 1",
+        "response": "take fork 4 from diningtable 1",
+        "next_obs": "You pick up the fork 4 from the diningtable 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 21,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 22,
+        "action": "move fork 4 to countertop 1",
+        "response": "move fork 4 to countertop 1",
+        "next_obs": "You move the fork 4 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 23,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 24,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      }
+    ]
+  },
+  {
+    "traj_idx": 7,
+    "task": "put a clean fork in countertop.",
+    "success": false,
+    "steps": [
+      {
+        "step": 0,
+        "action": "go to diningtable 1",
+        "response": "go to diningtable 1",
+        "next_obs": "You arrive at diningtable 1. On the diningtable 1, you see a bowl 2, a bowl 1, a butterknife 1, a fork 4, a fork 3, a fork 2, a fork 1, a knife 1, a pan 1, a pen 1, a pencil 2, a pencil 1, a peppershaker 1, a plate 1, a pot 1, a potato 1, a soapbottle 1, a spatula 1, a spoon 3, a spoon 2, a spoon 1, a tomato 1, and a winebottle 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 1,
+        "action": "take fork 1 from diningtable 1",
+        "response": "take fork 1 from diningtable 1",
+        "next_obs": "You pick up the fork 1 from the diningtable 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 2,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 3,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 4,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 5,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 6,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 7,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 8,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 9,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 10,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 11,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 12,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 13,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 14,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 15,
+        "action": "move fork 1 to sinkbasin 1",
+        "response": "move fork 1 to sinkbasin 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 16,
+        "action": "move fork 1 to sinkbasin 1",
+        "response": "move fork 1 to sinkbasin 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 17,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 18,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 19,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "Nothing happens.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": true
+      },
+      {
+        "step": 20,
+        "action": "go to sinkbasin 1",
+        "response": "go to sinkbasin 1",
+        "next_obs": "You arrive at sinkbasin 1. On the sinkbasin 1, you see nothing.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 21,
+        "action": "go to countertop 1",
+        "response": "go to countertop 1",
+        "next_obs": "You arrive at countertop 1. On the countertop 1, you see a bread 1, a knife 2, a lettuce 1, and a peppershaker 3.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 22,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 23,
+        "action": "take fork 1 from countertop 1",
+        "response": "take fork 1 from countertop 1",
+        "next_obs": "You pick up the fork 1 from the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      },
+      {
+        "step": 24,
+        "action": "move fork 1 to countertop 1",
+        "response": "move fork 1 to countertop 1",
+        "next_obs": "You move the fork 1 to the countertop 1.",
+        "reward": 0.0,
+        "done": false,
+        "filtered": false
+      }
+    ]
+  }
+]

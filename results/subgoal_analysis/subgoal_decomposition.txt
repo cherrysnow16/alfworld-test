@@ -1,0 +1,122 @@
+Task: put a clean fork in countertop.
+Success trajectories used: [1, 2, 3, 5]
+
+=== PROMPT ===
+
+You are analyzing successful trajectories of a goal-directed task.
+
+Your task is: put a clean fork in countertop.
+
+Below are successful trajectories that completed the task:
+Trajectory 1 (success):
+step 0: go to sinkbasin 1
+step 1: go to diningtable 1
+step 2: go to sinkbasin 1
+step 3: go to diningtable 1
+step 4: take fork 4 from diningtable 1
+step 5: go to countertop 1
+step 6: move fork 4 to countertop 1
+step 7: go to sinkbasin 1
+step 8: go to fridge 1
+step 9: go to countertop 1
+step 10: go to fridge 1
+step 11: go to diningtable 1
+step 12: go to fridge 1
+step 13: open fridge 1
+step 14: go to countertop 1
+step 15: take fork 4 from countertop 1
+step 16: move fork 4 to countertop 1
+step 17: take fork 4 from countertop 1
+step 18: move fork 4 to countertop 1
+step 19: take fork 4 from countertop 1
+step 20: go to sinkbasin 1
+step 21: clean fork 4 with sinkbasin 1
+step 22: go to countertop 1
+step 23: move fork 4 to countertop 1
+
+Trajectory 2 (success):
+step 0: go to fridge 1
+step 1: inventory
+step 2: go to drawer 1
+step 3: go to sinkbasin 1
+step 4: go to diningtable 1
+step 5: take fork 4 from diningtable 1
+step 6: go to countertop 1
+step 7: move fork 4 to countertop 1
+step 8: go to sinkbasin 1
+step 9: go to countertop 1
+step 10: take fork 4 from countertop 1
+step 11: go to sinkbasin 1
+step 12: clean fork 4 with sinkbasin 1
+step 13: go to countertop 1
+step 14: move fork 4 to countertop 1
+
+Trajectory 3 (success):
+step 0: go to diningtable 1
+step 1: go to sinkbasin 1
+step 2: go to diningtable 1
+step 3: take fork 1 from diningtable 1
+step 4: go to countertop 1
+step 5: move fork 1 to countertop 1
+step 6: take fork 1 from countertop 1
+step 7: go to sinkbasin 1
+step 8: clean fork 1 with sinkbasin 1
+step 9: go to countertop 1
+step 10: move fork 1 to countertop 1
+
+Trajectory 5 (success):
+step 0: go to diningtable 1
+step 1: go to countertop 1
+step 2: go to sinkbasin 1
+step 3: go to diningtable 1
+step 4: take fork 4 from diningtable 1
+step 5: go to countertop 1
+step 6: move fork 4 to countertop 1
+step 7: go to fridge 1
+step 8: open fridge 1
+step 9: go to sinkbasin 1
+step 10: go to drawer 1
+step 11: go to countertop 1
+step 12: take fork 4 from countertop 1
+step 13: go to sinkbasin 1
+step 14: clean fork 4 with sinkbasin 1
+step 15: go to countertop 1
+step 16: go to sinkbasin 1
+step 17: clean fork 4 with sinkbasin 1
+step 18: go to countertop 1
+step 19: move fork 4 to countertop 1
+
+Based on the task description and successful trajectories, decompose the task
+into an ordered list of subgoals that an agent must complete sequentially.
+
+Requirements:
+- Each subgoal should be a short phrase (at most 5 words)
+- Subgoals must be mutually exclusive and collectively exhaustive
+- Order them from first to last as they appear in the trajectories
+
+Output format:
+1. <subgoal>
+2. <subgoal>
+...
+
+=== RESULT ===
+1. Go to sinkbasin
+2. Take fork from diningtable
+3. Go to countertop
+4. Move fork to countertop
+5. Clean fork with sinkbasin
+6. Go to sinkbasin again
+7. Take fork from countertop
+8. Go to fridge
+9. Open fridge
+10. Go to sinkbasin
+11. Go to drawer
+12. Take fork from countertop
+13. Go to sinkbasin
+14. Clean fork with sinkbasin
+15. Go to countertop
+16. Move fork to countertop
+17. Go to sinkbasin again
+18. Clean fork with sinkbasin
+19. Go to countertop
+20. Move fork to countertop

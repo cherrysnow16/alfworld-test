@@ -1,0 +1,72 @@
+Task: put a clean fork in countertop.
+Success trajectories used: [1, 2]
+
+=== PROMPT ===
+
+You are analyzing successful trajectories of a goal-directed task.
+
+Your task is: put a clean fork in countertop.
+
+Below are successful trajectories that completed the task:
+Trajectory 1 (success):
+step 0: go to diningtable 1
+step 1: take fork 1 from diningtable 1
+step 2: go to countertop 1
+step 3: go to sinkbasin 1
+step 4: clean fork 1 with sinkbasin 1
+step 5: go to countertop 1
+step 6: move fork 1 to countertop 1
+
+Trajectory 2 (success):
+step 0: go to diningtable 1
+step 1: take fork 1 from diningtable 1
+step 2: go to countertop 1
+step 3: go to sinkbasin 1
+step 4: clean fork 1 with sinkbasin 1
+step 5: go to countertop 1
+step 6: go to diningtable 1
+step 7: go to countertop 1
+step 8: move fork 1 to countertop 1
+
+Based on the task description and successful trajectories, identify the minimal 
+set of high-level subgoals that are necessary and sufficient to complete the task.
+
+To do this:
+1. First, carefully read the task description and understand what the final 
+   goal state must be
+2. Then, look for common patterns across all successful trajectories — 
+   which key actions appear in every success?
+3. Abstract these common key actions into high-level subgoals that reflect 
+   meaningful progress toward the task goal
+
+Requirements:
+- Focus only on actions that directly advance the task goal
+- Each subgoal should be a short phrase (at most 5 words)
+- There should be at most 5 subgoals
+
+First, reason about the task and trajectories step by step within 
+<think> </think> tags.
+Then, output the subgoals within <subgoals> </subgoals> tags.
+
+Output format:
+<think>
+your think here
+</think>
+<subgoals>
+1. <subgoal>
+2. <subgoal>
+...
+</subgoals>
+
+=== FULL RESULT ===
+<think>
+The task is to put a clean fork in the countertop. The final goal state requires the fork to be moved to the countertop after cleaning it.
+</think>
+
+<subgoals>
+1. Clean fork with sinkbasin
+2. Move fork to countertop
+</subgoals>
+=== PARSED SUBGOALS ===
+1. Clean fork with sinkbasin
+2. Move fork to countertop

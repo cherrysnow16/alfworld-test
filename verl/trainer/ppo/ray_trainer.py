@@ -368,6 +368,7 @@ def compute_advantage(data: DataProto, adv_estimator, gamma=1.0, lam=1.0, num_re
             anchor_obs=anchor_obs,
             index=data.non_tensor_batch['uid'],
             traj_index=data.non_tensor_batch['traj_uid'],
+            subgoal=data.non_tensor_batch.get('subgoal', None),
         )
         data.batch['advantages'] = advantages
         data.batch['returns'] = returns

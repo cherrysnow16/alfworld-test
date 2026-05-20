@@ -1,0 +1,50 @@
+[
+  {
+    "traj_idx": 0,
+    "task": "put a clean fork in countertop.",
+    "success": false,
+    "belief_assignment": "Here's the assignment of steps to subgoals:\n\n```plaintext\nstep 0: 1\nstep 1: 2\nstep 2: 3\nstep 3: 4\nstep 4: 5\nstep 5: 6\nstep 6: 7\nstep 7: 8\nstep 8: 9\nstep 9: 10\nstep 10: 11\nstep 11: 12\nstep 12: 13\nstep 13: 14\nstep 14: 15\nstep 15: 16\nstep 16: 17\nstep 17: 18\nstep 18: 19\n```\n\nThis mapping ensures that each step corresponds to the correct subgoal in the sequence provided."
+  },
+  {
+    "traj_idx": 1,
+    "task": "put a clean fork in countertop.",
+    "success": true,
+    "belief_assignment": "Here's the assignment of steps to subgoals:\n\n```plaintext\nstep 0: 1\nstep 1: 2\nstep 2: 1\nstep 3: 1\nstep 4: 4\nstep 5: 6\nstep 6: 7\nstep 7: 8\nstep 8: 9\nstep 9: 10\nstep 10: 11\nstep 11: 12\nstep 12: 13\nstep 13: 14\nstep 14: 15\nstep 15: 16\nstep 16: 17\nstep 17: 18\nstep 18: 19\nstep 19: 20\nstep 20: 21\nstep 21: 22\nstep 22: 23\n```\n\nThis mapping assigns each step to the corresponding subgoal based on the sequence and actions described in the task."
+  },
+  {
+    "traj_idx": 2,
+    "task": "put a clean fork in countertop.",
+    "success": true,
+    "belief_assignment": "Here's the assignment of steps to subgoals:\n\n```plaintext\nstep 0: 1\nstep 1: 1\nstep 2: 1\nstep 3: 1\nstep 4: 1\nstep 5: 2\nstep 6: 3\nstep 7: 4\nstep 8: 3\nstep 9: 3\nstep 10: 3\nstep 11: 3\nstep 12: 3\nstep 13: 3\nstep 14: 3\n```\n\nExplanation:\n- Step 0 and Step 1 are part of the initial setup (going to fridge, inventorying).\n- Steps 2 through 5 involve taking the fork from the dining table.\n- Steps 6 through 10 involve moving the fork to the countertop.\n- Steps 11 through 14 involve cleaning the fork at the sink basin."
+  },
+  {
+    "traj_idx": 3,
+    "task": "put a clean fork in countertop.",
+    "success": true,
+    "belief_assignment": "Here's the assignment of steps to subgoals:\n\n```plaintext\nstep 0: 1\nstep 1: 2\nstep 2: 1\nstep 3: 3\nstep 4: 4\nstep 5: 5\nstep 6: 7\nstep 7: 8\nstep 8: 9\nstep 9: 10\nstep 10: 11\n```\n\nThis mapping ensures that each step corresponds to the correct subgoal as per the given decomposition."
+  },
+  {
+    "traj_idx": 4,
+    "task": "put a clean fork in countertop.",
+    "success": false,
+    "belief_assignment": "Here's the assignment of steps to subgoals:\n\n```plaintext\nstep 0: 1\nstep 1: 2\nstep 2: 3\nstep 3: 4\nstep 4: 5\nstep 5: 6\nstep 6: 7\nstep 7: 8\nstep 8: 9\nstep 9: 10\nstep 10: 11\nstep 11: 12\nstep 12: 13\nstep 13: 14\nstep 14: 15\nstep 15: 16\nstep 16: 17\nstep 17: 18\nstep 18: 19\nstep 19: 20\nstep 20: 21\nstep 21: 22\n```\n\nThis mapping assigns each step to the corresponding subgoal based on the sequence provided."
+  },
+  {
+    "traj_idx": 5,
+    "task": "put a clean fork in countertop.",
+    "success": true,
+    "belief_assignment": "Here's the assignment of steps to subgoals:\n\n```plaintext\nstep 0: 1\nstep 1: 4\nstep 2: 3\nstep 3: 1\nstep 4: 4\nstep 5: 1\nstep 6: 4\nstep 7: 8\nstep 8: 9\nstep 9: 11\nstep 10: 11\nstep 11: 11\nstep 12: 4\nstep 13: 11\nstep 14: 9\nstep 15: 11\nstep 16: 4\nstep 17: 9\nstep 18: 11\nstep 19: 4\n```\n\nThis mapping ensures that each step corresponds to the correct subgoal based on the sequence and actions described in the task."
+  },
+  {
+    "traj_idx": 6,
+    "task": "put a clean fork in countertop.",
+    "success": false,
+    "belief_assignment": "Here's the assignment for each step based on the given subgoals:\n\nstep 0: 1\nstep 1: 2\nstep 2: 3\nstep 3: 4\nstep 4: 5\nstep 5: 6\nstep 6: 7\nstep 7: 8\nstep 8: 9\nstep 9: 10\nstep 10: 11\nstep 11: 12\nstep 12: 13\nstep 13: 14\nstep 14: 15\nstep 15: 16\nstep 16: 17\nstep 17: 18\nstep 18: 19\nstep 19: 20"
+  },
+  {
+    "traj_idx": 7,
+    "task": "put a clean fork in countertop.",
+    "success": false,
+    "belief_assignment": "Here's the assignment of steps to subgoals:\n\n```plaintext\nstep 0: 1\nstep 1: 1\nstep 2: 1\nstep 3: 1\nstep 4: 1\nstep 5: 1\nstep 6: 1\nstep 7: 1\nstep 8: 1\nstep 9: 1\nstep 10: 1\nstep 11: 1\nstep 12: 1\nstep 13: 1\nstep 14: 1\nstep 15: 1\nstep 16: 1\nstep 17: 1\nstep 18: 1\nstep 19: 1\nstep 20: 1\n```\n\nEach step is assigned to the first occurrence of that specific action (e.g., going to the dining table or taking the fork)."
+  }
+]

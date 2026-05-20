@@ -18,6 +18,7 @@ Core functions to implement RewardFlow algorithms.
 The function implemented in this file should be used by trainer with different distributed strategies to implement RewardFlow
 """
 
+import re
 import uuid
 from collections import Counter, defaultdict
 from difflib import SequenceMatcher
@@ -95,20 +96,21 @@ def compute_rewardflow_outcome_advantage(token_level_rewards: torch.Tensor,
                                    epsilon: float = 1e-6,
                                    step_advantage_w: float = 1.0,
                                    mode: str = "mean_norm",
+                                   subgoal: np.array = None,
                                    ):
-    
+
     if mode == "mean_std_norm":
         remove_std = False
     elif mode == "mean_norm":
         remove_std = True
     else:
         raise ValueError(f"Unknown mode: {mode}")
-    
+
     # Compute episode-level group reward
     episode_advantages = episode_norm_reward(token_level_rewards, response_mask, index, traj_index, epsilon, remove_std)
-    
+
     # Compute step_group_uids
-    step_group_uids = build_step_group(anchor_obs, index)
+    step_group_uids = build_step_group(anchor_obs, index, subgoal=subgoal)
 
     # Compute step-level group reward
     step_advantages = step_norm_reward(step_rewards, response_mask, step_group_uids, epsilon, remove_std)
@@ -186,37 +188,46 @@ def episode_norm_reward(token_level_rewards: torch.Tensor,
     return episode_advantages
 
 
-def build_step_group(anchor_obs: np.array, index: np.array, summarize: bool = False):
+def build_step_group(anchor_obs: np.array, index: np.array, subgoal: np.array = None, summarize: bool = False):
     """
     Group observations by index and then cluster identical observations within each index group.
     Assigns a unique step_group_uid (UUID) to each cluster.
-    
+
+    When subgoal is provided, the cluster key becomes (obs, subgoal) so that the same
+    observation reached under different subgoal phases is treated as a distinct node.
+
     Parameters:
     -----------
     anchor_obs : np.array
         Array of observation strings
     index : np.array
         Array of episode_group_uid
+    subgoal : np.array or None
+        Per-step subgoal integers; if provided, cluster key = (obs, subgoal).
     summarize : bool
         Whether to summarize the group sizes (default: False)
-    
+
     Returns:
     --------
     np.array
         Array of step_group_uid values corresponding to the original anchor_obs array
     """
     step_group_uids = np.empty(len(anchor_obs), dtype=object)
-    
+
     unique_indices = np.unique(index)
 
     group_size = []
     for idx in unique_indices:
         indices = np.where(index == idx)[0]
         obs_group = anchor_obs[indices]
-        
+
         clusters = defaultdict(list)
         for i, obs in enumerate(obs_group):
-            clusters[to_hashable(obs)].append(indices[i])
+            if subgoal is not None:
+                key = (to_hashable(obs), int(subgoal[indices[i]]))
+            else:
+                key = to_hashable(obs)
+            clusters[key].append(indices[i])
         
         for obs, original_indices in clusters.items():
             uid = str(uuid.uuid4())
@@ -290,6 +301,45 @@ def step_norm_reward(step_rewards: torch.Tensor,
 def general_clean_trajectory(trajectory, idx_to_state):
     return trajectory
 
+
+_ACTION_RE  = re.compile(r"<action>(.*?)</action>", re.DOTALL | re.IGNORECASE)
+_GOTO_RE    = re.compile(r"^go to\b", re.IGNORECASE)
+_TAKE_RE    = re.compile(r"^(take|pick up)\b", re.IGNORECASE)
+_OPEN_RE    = re.compile(r"^(open|close)\b", re.IGNORECASE)
+_CLEAN_RE   = re.compile(r"^(clean|wash|rinse)\b", re.IGNORECASE)
+_HEAT_RE    = re.compile(r"^(heat|cool|chill)\b", re.IGNORECASE)
+_PUT_RE     = re.compile(r"^(put|place|move|drop|leave)\b", re.IGNORECASE)
+
+
+def _assign_subgoal_heuristic(action: str) -> int:
+    if _GOTO_RE.match(action):
+        return 1
+    if _TAKE_RE.match(action) or _OPEN_RE.match(action):
+        return 2
+    if _CLEAN_RE.match(action) or _HEAT_RE.match(action):
+        return 3
+    if _PUT_RE.match(action):
+        return 4
+    return 1
+
+
+def _assign_subgoals_to_batch(total_batch_list, tokenizer):
+    """Decode each step's response, extract <action>, assign heuristic subgoal int in-place."""
+    for traj in total_batch_list:
+        for item in traj:
+            if 'responses' not in item:
+                item['subgoal'] = 1
+                continue
+            try:
+                raw = tokenizer.decode(item['responses'], skip_special_tokens=True)
+            except Exception:
+                item['subgoal'] = 1
+                continue
+            m = _ACTION_RE.search(raw)
+            action = m.group(1).strip() if m else (raw.strip().split('\n')[-1] if raw.strip() else "")
+            item['subgoal'] = _assign_subgoal_heuristic(action)
+
+
 def apply_rewardflow_propagation(total_batch_list, 
                                  config,
                                  tokenizer,
@@ -316,6 +366,10 @@ def apply_rewardflow_propagation(total_batch_list,
         propagate_reward_decay
     )
 
+
+    use_subgoal = getattr(config.algorithm, 'use_subgoal_graph', False)
+    if use_subgoal:
+        _assign_subgoals_to_batch(total_batch_list, tokenizer)
 
     raw_state_list, raw_action_list = envs.state_preprocess(total_batch_list, tokenizer)
     
@@ -369,14 +423,19 @@ def apply_rewardflow_propagation(total_batch_list,
     new_reward_abs_list = []
     for i in range(len(total_batch_list)):
         batch_idx = i * len(state_to_idx_list) // len(total_batch_list)
-        initial_state = to_hashable(total_batch_list[i][0]['anchor_obs'])
+        step0 = total_batch_list[i][0]
+        sg0 = step0.get('subgoal') if use_subgoal else None
+        if sg0 is not None:
+            initial_key = (to_hashable(step0['anchor_obs']), int(sg0))
+        else:
+            initial_key = to_hashable(step0['anchor_obs'])
         new_reward = []
         new_reward_abs = []
-        
+
         try:
-            state_idx = state_to_idx_list[batch_idx][initial_state]
+            state_idx = state_to_idx_list[batch_idx][initial_key]
         except KeyError as e:
-            print(f"KeyError: initial_state {initial_state} not found in state_to_idx_list[{batch_idx}]")
+            print(f"KeyError: initial_key {initial_key} not found in state_to_idx_list[{batch_idx}]")
             print(f"Available keys: {list(state_to_idx_list[batch_idx].keys())}")
             raise e
         try:
@@ -385,12 +444,17 @@ def apply_rewardflow_propagation(total_batch_list,
             print(f"KeyError: state_idx {state_idx} not found in value_dict_list[{batch_idx}]")
             print(f"Available keys: {list(value_dict_list[batch_idx].keys())}")
             raise e
-        
+
         for j in range(len(total_batch_list[i])-1):
             if not total_batch_list[i][j]['active_masks']:
                 break
-            cur_state = to_hashable(total_batch_list[i][j+1]['anchor_obs'])
-            state_idx = state_to_idx_list[batch_idx][cur_state]
+            step_next = total_batch_list[i][j+1]
+            sg_next = step_next.get('subgoal') if use_subgoal else None
+            if sg_next is not None:
+                cur_key = (to_hashable(step_next['anchor_obs']), int(sg_next))
+            else:
+                cur_key = to_hashable(step_next['anchor_obs'])
+            state_idx = state_to_idx_list[batch_idx][cur_key]
             cur_reward = value_dict_list[batch_idx][state_idx]
             
             new_reward.append(cur_reward - prev_reward)
